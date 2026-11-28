@@ -1,6 +1,7 @@
 {
   "applicationsOpen": false,
   "applicationYear": "2026/27",
+  "contactEmail": "rapid.ubc@gmail.com",
   "links": {
     "applicationForm": "https://forms.gle/oxCytpJEqkYugr327",
     "modellingForm": "https://forms.gle/X3vZeczA8fpBVzAt6",
@@ -9,8 +10,7 @@
     "linkedin": "https://www.linkedin.com/company/ubc-rapid/",
     "sponsorshipPackage": "https://drive.google.com/file/d/1hXsTKhBoHx6_ZGMuVTxlAbnuue84qb-A/view?usp=sharing",
     "donateOrganizations": "https://donate.give.ubc.ca/page/80953/donate/1?transaction.dirgift=UBC+Rapid%20G1273",
-    "donateIndividuals": "https://give.ubc.ca/",
-    "linktree": "https://linktr.ee/ubcrapid"
+    "donateIndividuals": "https://give.ubc.ca/"
   }
 }
 

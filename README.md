@@ -19,7 +19,7 @@ Welcome to the UBC RAPID website repository! [UBC RAPID](https://ubc-rapid.com/)
 
 To engage with UBC RAPID:
 
-- **Contact Us**: Reach out through our [contact page](https://ubc-rapid.com/contact) for inquiries or to request services.
+- **Contact Us**: Email us at [rapid.ubc@gmail.com](mailto:rapid.ubc@gmail.com) for inquiries or to request services. You can also find our email at the bottom of every page on the website.
 - **Join the Team**: Opportunities may be available for students interested in contributing to the team's mission and gaining hands-on experience in rapid prototyping.
 
 ## Technologies Used
