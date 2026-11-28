@@ -29,6 +29,13 @@
   overflow-wrap: break-word;
 }
 
+/* Bulleted list in page text: add className="list" to the <ul>. */
+.list li {
+  margin: 10px 0 10px 5%;
+  font-family: Signika Negative, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+}
+
   .home,
   .printing,
   .consulting,
