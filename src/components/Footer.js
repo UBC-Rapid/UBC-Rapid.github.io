@@ -10,46 +10,28 @@ function Footer() {
     };
 
     return (
-        <div className='footer-container'>
-           <section className='footer-subscription'>
-                <p className='footer-subscription-heading'>
-                    Keep up to date with UBC Rapid on social media!
-                </p>
-                <p className='footer-subscription-text'>
-                    Find us on Facebook, Instagram and Linkedin.
-                </p>
-                <p className='footer-subscription-text'></p>
-                <p className='footer-subscription-text'>
-                    Put in a request for any of our services all throughout the school year.
-                </p>
-            </section>
-            <div className='footer-links'>
-                <div className='footer-link-wrapper'>
-                    <div className='footer-link-items'>
-                        <h3><Link to='/modelling' onClick={scrollToTop}>Modelling</Link></h3>
-                    </div>
-                    <div className='footer-link-items'>
-                        <h3><Link to='/exotic_materials' onClick={scrollToTop}>Exotic Materials</Link></h3>
-                    </div>
-                    <div className='footer-link-items'>
-                        <h3><Link to='/filament_recycler' onClick={scrollToTop}>Filament Recycler</Link></h3>
-                    </div>
-                    <div className='footer-link-items'>
-                        <h3><Link to='/projects' onClick={scrollToTop}>Advancements</Link></h3>
-                    </div>
-                    <div className='footer-link-items'>
-                        <h3><Link to='/join-us' onClick={scrollToTop}>Join Us</Link></h3>
-                    </div>
-                </div>  
-            </div>
-            <section className='social-media'>
-                <div className='social-media-wrap'>
-                
-                    <Link to='/' onClick={scrollToTop} className='footer-logo'>
-                        <img src='/images/rapid_logo.png' className='rapid-logo' alt="" />
+        <footer className='footer-container'>
+            <div className='footer-inner'>
+
+                <div className='footer-brand'>
+                    <Link to='/' onClick={scrollToTop} className='footer-logo' aria-label='UBC Rapid home page'>
+                        <img src='/images/rapid_logo.png' className='footer-logo-img' alt='UBC Rapid' />
                     </Link>
-                   
+                    <p className='footer-text'>
+                        A rapid prototyping engineering design team at UBC.
+                    </p>
                     <small className='website-rights'>UBC RAPID © {new Date().getFullYear()}</small>
+                </div>
+
+                <section className='footer-contact' aria-labelledby='footer-contact-heading'>
+                    <h2 id='footer-contact-heading' className='footer-heading'>Contact Us</h2>
+                    <p className='footer-text'>
+                        Questions or service requests? We'd love to hear from you.
+                    </p>
+                    <a className='footer-email' href={`mailto:${siteConfig.contactEmail}`}>
+                        <i className='fas fa-envelope' aria-hidden='true'></i>
+                        <span>{siteConfig.contactEmail}</span>
+                    </a>
                     <div className='social-icons'>
                         <a className='social-icon-link facebook'
                             target="_blank"
@@ -57,7 +39,7 @@ function Footer() {
                             aria-label='Facebook'
                             rel="noreferrer"
                         >
-                           <i className='fab fa-facebook-f'></i> 
+                            <i className='fab fa-facebook-f'></i>
                         </a>
                         <a className='social-icon-link instagram'
                             target="_blank"
@@ -76,11 +58,10 @@ function Footer() {
                             <i className='fab fa-linkedin'></i>
                         </a>
                     </div>
-                </div>
-            </section>
+                </section>
 
-            
-        </div>
+            </div>
+        </footer>
     );
 }
 

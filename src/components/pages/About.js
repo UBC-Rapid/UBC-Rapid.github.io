@@ -58,17 +58,6 @@ function About() {
                         <h1>Our Team</h1>
                         <img src="images/teamphoto2026.jpg" alt="UBC Rapid team photo, 2026"></img>
                     </div>
-                    <div className="info-btns-about-us">
-                        <Button
-                            className='btns'
-                            buttonStyle='btn--primary'
-                            buttSize='btn--large'
-                            newTab='true'
-                            link={siteConfig.links.linktree}
-                        >
-                            Contact Us
-                        </Button>
-                    </div>
                     <div className='sponsorship_wrapper'>
                         <h1>Our Sponsors</h1>
                     </div>
