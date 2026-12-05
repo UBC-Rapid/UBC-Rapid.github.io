@@ -46,7 +46,7 @@ export default function Projects() {
             and technical skills needed to work safely and efficiently in the space.
           </p>
 
-          <ul>
+          <ul className="list">
             <li>Operating and troubleshooting 3D printers</li>
             <li>General 3D-printer safety orientation</li>
             <li>CAD design fundamentals</li>
